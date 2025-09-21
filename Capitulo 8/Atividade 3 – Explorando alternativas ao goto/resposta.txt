@@ -1,0 +1,5 @@
+Com goto, precisaríamos criar vários rótulos e saltos manuais, tornando o código confuso e propenso a erros 
+
+Usando break, continue e return, o código fica mais expressivo, seguro e legível, eliminando a necessidade de saltos incontroláveis
+
+- E as alternativas modernas ao goto tornam o código mais organizado, seguro e fácil de entender

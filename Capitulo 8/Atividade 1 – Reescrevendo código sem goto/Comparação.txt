@@ -1,0 +1,7 @@
+O código original com goto funciona, mas é difícil de ler e manter, porque o fluxo de execução “salta” para rótulos
+
+A versão com while já é mais clara, pois mostra a condição de parada diretamente no laço
+
+A versão com for é ainda mais legível e concisa, porque expressa naturalmente a ideia de um contador
+
+- Assim, for e while aumentam a clareza, evitam erros de lógica e tornam o código mais estruturado e fácil de manter

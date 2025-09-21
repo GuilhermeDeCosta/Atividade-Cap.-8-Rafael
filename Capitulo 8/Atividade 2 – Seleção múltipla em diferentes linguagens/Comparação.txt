@@ -1,0 +1,5 @@
+Em C, o switch/case organiza bem múltiplas opções, mas exige mais código detalhado
+
+Em Python, o if/elif/else é mais simples e direto, com menos código complicado
+
+- A implementação foi mais simples e legível em Python, pois a linguagem tem sintaxe mais enxuta
